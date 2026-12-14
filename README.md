@@ -1,13 +1,17 @@
-### Hi, I'm Tanya
+### Tanya Aggarwal
 
-3rd-year CS @ JIIT Noida | CGPA 8.64 | Open to SWE Internships (May–Jun 2027)
+3rd-year B.Tech CSE, JIIT Noida · CGPA 8.64  
+Open to a 2-month SWE internship, May–June 2027 · backend, ML infrastructure, or full-stack
 
-**Stack:** Python · C++17 · FastAPI · JavaScript · ML (XGBoost, scikit-learn) · Git
+**Stack:** Python · C++17 · FastAPI · JavaScript · React · scikit-learn · ONNX
 
-**Projects I've built:**
-- [RailGuard](https://github.com/tanyyaaa33/railguard) — C++17 graph simulation of Indian Railways. 13 articulation points, 17 bridge edges, 16% PDM reduction.
-- [DarkShield](https://github.com/tanyyaaa33/Darkshield) — Chrome extension detecting dark patterns on e-commerce pages.
+**Experience**  
+Tech lead at Writomat (June 2026–present) — React Native, Expo, and Firebase, on a 4-person team.
 
-**Looking for:** 2-month SWE internship, May–June 2027. Backend / ML infra / full-stack.
+**Projects**
 
-📧 tanyaaggarwal523@gmail.com | [LinkedIn](https://linkedin.com/in/tanya-aggarwal-198039316)
+- [RailGuard](https://github.com/tanyyaaa33/railguard) — C++17 model of delay cascades on Indian Railways. Tarjan bridge and articulation-point search, a delay DAG, and interventions ranked by passenger-delay impact. 13 articulation points, 17 bridge edges.
+- [DarkShield](https://github.com/tanyyaaa33/Darkshield) — Chrome extension that flags dark patterns on Indian e-commerce pages, with in-browser ONNX inference. Merged holdout macro F1 **0.905** on 5,663 labeled rows.
+- [Portfolio](https://github.com/tanyyaaa33/tanya-portfolio) — Personal site in React, Vite, and Tailwind.
+
+📧 tanyaaggarwal523@gmail.com · [LinkedIn](https://www.linkedin.com/in/tanya-aggarwal-198039316)
