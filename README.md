@@ -3,10 +3,10 @@
 3rd-year B.Tech CSE, JIIT Noida · CGPA 8.64  
 Open to a 2-month SWE internship, May–June 2027 · backend, ML infrastructure, or full-stack
 
-**Stack:** Python · C++17 · FastAPI · JavaScript · React · scikit-learn · ONNX
+**Stack:** Python · C++17 · JavaScript · FastAPI · React · React Native · Node.js · Firebase · MongoDB · scikit-learn · ONNX
 
 **Experience**  
-Tech lead at Writomat (June 2026–present) — React Native, Expo, and Firebase, on a 4-person team.
+Tech lead at Writomat (July 2026–present) — React Native, Expo, and Firebase, on a 4-person team.
 
 **Projects**
 
